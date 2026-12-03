@@ -1,0 +1,5 @@
+*.jsfl text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.fla binary
+*.png binary
